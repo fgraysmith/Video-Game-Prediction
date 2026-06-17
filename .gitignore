@@ -1,0 +1,43 @@
+# Data files (large/raw)
+data/raw/
+data/processed/
+
+# API keys / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Model artifacts (large)
+*.pkl
+*.joblib
+*.model
+
+# Cache
+.cache/
+rawg_cache/

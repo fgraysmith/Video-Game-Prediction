@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import xgboost; print\\('xgboost:', xgboost.__version__\\)\")"
+    ]
+  }
+}
